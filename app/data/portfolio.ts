@@ -21,7 +21,7 @@ export const NAV: { id: string; label: string }[] = [
 
 export const EDUCATION: { degree: string; school: string; period: string; detail: string }[] = [
 	{
-		degree: "Fsc - Pre Engineering",
+		degree: "Fsc - Pre-Egingineering",
 		school: "Punjab Group of Colleges",
 		period: "2020 — 2022",
 		detail: "",
